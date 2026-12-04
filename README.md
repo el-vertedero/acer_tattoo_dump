@@ -1,0 +1,14 @@
+# sys_mssi_t_64_ab-user 12 SP1A.210812.016 1747616992 release-keys
+- manufacturer: acer
+- platform: mt8168
+- codename: Tattoo
+- flavor: sys_mssi_t_64_ab-user
+- release: 12
+- id: SP1A.210812.016
+- incremental: 1747616992
+- tags: release-keys
+- fingerprint: acer/A10-11/Tattoo:12/SP1A.210812.016/1747616992:user/release-keys
+- is_ab: true
+- brand: acer
+- branch: sys_mssi_t_64_ab-user-12-SP1A.210812.016-1747616992-release-keys
+- repo: acer_tattoo_dump

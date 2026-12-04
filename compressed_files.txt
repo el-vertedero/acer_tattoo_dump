@@ -1,0 +1,4 @@
+system/system/system_ext/apex/com.android.vndk.v30.apex.zst
+product/app/WebViewGoogle/WebViewGoogle.apk.zst
+product/priv-app/GmsCore/GmsCore.apk.zst
+product/priv-app/Velvet/Velvet.apk.zst

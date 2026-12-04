@@ -1,0 +1,157 @@
+/vendor/lib/modules/mt6577_auxadc.ko:
+/vendor/lib/modules/phy-mtk-tphy.ko:
+/vendor/lib/modules/mtk-pmic-keys.ko:
+/vendor/lib/modules/mtk_ts_bts.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/atf_logger.ko:
+/vendor/lib/modules/mtk_gpu_hal.ko:
+/vendor/lib/modules/mtk-smi.ko:
+/vendor/lib/modules/mtk_iommu_sec.ko: /vendor/lib/modules/tz_module.ko
+/vendor/lib/modules/cpuqos_v3.ko:
+/vendor/lib/modules/aee_hangdet.ko: /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/alsps_common.ko: /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/mali_kbase.ko: /vendor/lib/modules/ged.ko /vendor/lib/modules/gpueb.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko /vendor/lib/modules/system_heap.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/fmradio_drv_mt6631.ko: /vendor/lib/modules/wmt_drv.ko /vendor/lib/modules/btif_drv.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/camera_isp.ko: /vendor/lib/modules/cmdq_helper_inf.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/mtk-icc-core.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/leds-mtk.ko:
+/vendor/lib/modules/stk8baxx.ko: /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/mainaf.ko:
+/vendor/lib/modules/mtu3.ko: /vendor/lib/modules/sloa.ko /vendor/lib/modules/clkbuf.ko
+/vendor/lib/modules/mmqos-common.ko: /vendor/lib/modules/mtk-mmdvfs-debug.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-mmdvfs.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk-icc-core.ko
+/vendor/lib/modules/snd-soc-mt8168-adsp-pcm.ko: /vendor/lib/modules/mt8168-p1.ko /vendor/lib/modules/snd-soc-mt8168-pcm.ko /vendor/lib/modules/snd-soc-mtk-common.ko /vendor/lib/modules/mt6357-accdet.ko /vendor/lib/modules/hifixdsp_audio_ipi.ko /vendor/lib/modules/hifi_dsp.ko /vendor/lib/modules/sloa.ko /vendor/lib/modules/clkbuf.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mt8168_thermal.ko: /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/fpsgo.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/mtk-dvfsrc.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/cpuqos_v3.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/mediatek-drm.ko /vendor/lib/modules/mmqos-common.ko /vendor/lib/modules/mtk-mmdvfs-debug.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-mmdvfs.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk_panel_ext.ko /vendor/lib/modules/mtk_sync.ko /vendor/lib/modules/leds-mtk.ko /vendor/lib/modules/ite66121_hdmi.ko /vendor/lib/modules/mmprofile.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/mtk-icc-core.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/gpueb.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko /vendor/lib/modules/system_heap.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/gpueb.ko: /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/ltr559.ko: /vendor/lib/modules/alsps_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/mtk_heap_debug.ko: /vendor/lib/modules/mtk_sec_heap_mt8xxx.ko /vendor/lib/modules/system_heap.ko /vendor/lib/modules/tz_module.ko
+/vendor/lib/modules/btif_drv.ko:
+/vendor/lib/modules/sensor_probe.ko: /vendor/lib/modules/alsps_common.ko /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/monitor_hang.ko: /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/systracker.ko:
+/vendor/lib/modules/pwm-mtk-disp.ko:
+/vendor/lib/modules/mtk_svs.ko: /vendor/lib/modules/mt8168_picachu.ko
+/vendor/lib/modules/mdp_drv_mt8168.ko: /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mmprofile.ko /vendor/lib/modules/cmdq_helper_inf.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/mtk-icc-core.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/ite66121_hdmi.ko:
+/vendor/lib/modules/mtk-dvfsrc-helper.ko: /vendor/lib/modules/mtk-dvfsrc.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_gpu_qos.ko: /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_tinysys_ipi.ko: /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/hwmon.ko:
+/vendor/lib/modules/connadp.ko:
+/vendor/lib/modules/mtk-dvfsrc-regulator.ko: /vendor/lib/modules/mtk-dvfsrc.ko
+/vendor/lib/modules/clkbuf.ko:
+/vendor/lib/modules/cust_panel.ko: /vendor/lib/modules/mtk_panel_ext.ko
+/vendor/lib/modules/mtk_cooler_kshutdown.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mir3da_common.ko: /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/met.ko:
+/vendor/lib/modules/mtk-vcu.ko: /vendor/lib/modules/mtk-vcodec-common.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk-kpd.ko:
+/vendor/lib/modules/wlan_drv_gen4m.ko: /vendor/lib/modules/cfg80211.ko /vendor/lib/modules/wmt_chrdev_wifi.ko /vendor/lib/modules/conninfra.ko /vendor/lib/modules/emi-mpu.ko /vendor/lib/modules/wmt_drv.ko /vendor/lib/modules/btif_drv.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_panel_ext.ko:
+/vendor/lib/modules/extcon-mtk-usb.ko:
+/vendor/lib/modules/mmprofile.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk-pm-domain-disable-unused.ko:
+/vendor/lib/modules/mtk_perf_ioctl.ko: /vendor/lib/modules/cpuqos_v3.ko /vendor/lib/modules/scheduler.ko
+/vendor/lib/modules/accel_common.ko: /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/snd-soc-mt6357.ko:
+/vendor/lib/modules/mtk_rpmsg_mbox.ko: /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/mtk-mbox.ko:
+/vendor/lib/modules/mtk_gpufreq.ko: /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_charger_framework.ko: /vendor/lib/modules/adapter_class.ko /vendor/lib/modules/mtk_charger_algorithm_class.ko
+/vendor/lib/modules/hifi_dsp.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk-vb2.ko:
+/vendor/lib/modules/mt8168_spower.ko:
+/vendor/lib/modules/mtk_cm_mgr.ko: /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko
+/vendor/lib/modules/mxc6655.ko: /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/adapter_class.ko:
+/vendor/lib/modules/mtk_cooler_cam.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/clk-chk-mt8168.ko:
+/vendor/lib/modules/mtk_cm_mgr_mt8168.ko: /vendor/lib/modules/mtk-dvfsrc.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko
+/vendor/lib/modules/mtk_charger_algorithm_class.ko:
+/vendor/lib/modules/aee_aed.ko: /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/stk8ba53.ko: /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/mt8168_cpufreq.ko: /vendor/lib/modules/mt8168_spower.ko
+/vendor/lib/modules/mtk-cqdma.ko:
+/vendor/lib/modules/tcpc_husb320_no_tcpc.ko: /vendor/lib/modules/extcon-mtk-usb.ko
+/vendor/lib/modules/tpd.ko: /vendor/lib/modules/mtk_disp_notify.ko
+/vendor/lib/modules/mmqos-mt8168.ko: /vendor/lib/modules/mmqos-common.ko /vendor/lib/modules/mtk-mmdvfs-debug.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-mmdvfs.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk-icc-core.ko
+/vendor/lib/modules/cmdq-platform-mt8168.ko: /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/dfd.ko:
+/vendor/lib/modules/mt6357-accdet.ko:
+/vendor/lib/modules/met_gpu_api.ko: /vendor/lib/modules/met.ko /vendor/lib/modules/mtk_gpu_hal.ko
+/vendor/lib/modules/mediatek-drm.ko: /vendor/lib/modules/mmqos-common.ko /vendor/lib/modules/mtk-mmdvfs-debug.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-mmdvfs.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk_panel_ext.ko /vendor/lib/modules/mtk_sync.ko /vendor/lib/modules/leds-mtk.ko /vendor/lib/modules/ite66121_hdmi.ko /vendor/lib/modules/mmprofile.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/mtk-icc-core.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/scheduler.ko:
+/vendor/lib/modules/xhci-mtk-hcd.ko:
+/vendor/lib/modules/met_sspm_api.ko:
+/vendor/lib/modules/met_backlight_api.ko: /vendor/lib/modules/met.ko /vendor/lib/modules/leds-mtk.ko
+/vendor/lib/modules/wmt_drv.ko: /vendor/lib/modules/btif_drv.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/met_vcore_api.ko:
+/vendor/lib/modules/imgsensor_mt8168.ko:
+/vendor/lib/modules/mtk-icc-core.ko:
+/vendor/lib/modules/mtk-vcodec-enc-v1.ko: /vendor/lib/modules/mtk-vcodec-common.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-icc-core.ko
+/vendor/lib/modules/clk-disable-unused.ko:
+/vendor/lib/modules/nvmem_mtk-devinfo.ko:
+/vendor/lib/modules/mtk_sec_heap_mt8xxx.ko: /vendor/lib/modules/tz_module.ko
+/vendor/lib/modules/leds-mtk-pwm.ko: /vendor/lib/modules/leds-mtk.ko
+/vendor/lib/modules/panel_wb_common_lcm.ko: /vendor/lib/modules/cust_panel.ko /vendor/lib/modules/mtk_panel_ext.ko
+/vendor/lib/modules/mtk-dvfsrc.ko:
+/vendor/lib/modules/mtk-dvfsrc-start.ko:
+/vendor/lib/modules/mtk-btcvsd.ko:
+/vendor/lib/modules/camera_sysram.ko:
+/vendor/lib/modules/emi-mpu.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/zsmalloc.ko:
+/vendor/lib/modules/conninfra.ko: /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/met_ipi_api.ko:
+/vendor/lib/modules/gcpu.ko: /vendor/lib/modules/tz_module.ko
+/vendor/lib/modules/mt8168_picachu.ko:
+/vendor/lib/modules/cfg80211.ko:
+/vendor/lib/modules/system_heap.ko:
+/vendor/lib/modules/vpu.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/aee_rs.ko: /vendor/lib/modules/mediatek-drm.ko /vendor/lib/modules/mmqos-common.ko /vendor/lib/modules/mtk-mmdvfs-debug.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-mmdvfs.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk_panel_ext.ko /vendor/lib/modules/mtk_sync.ko /vendor/lib/modules/leds-mtk.ko /vendor/lib/modules/ite66121_hdmi.ko /vendor/lib/modules/mmprofile.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/mtk-icc-core.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_tsAll.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_cooler_VR_FPS.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/met_mcupm_api.ko:
+/vendor/lib/modules/mtk-vcodec-common.ko:
+/vendor/lib/modules/8250_mtk.ko:
+/vendor/lib/modules/tz_module.ko:
+/vendor/lib/modules/snd-soc-mtk-common.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mt8168-p1.ko: /vendor/lib/modules/snd-soc-mt8168-pcm.ko /vendor/lib/modules/snd-soc-mtk-common.ko /vendor/lib/modules/mt6357-accdet.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/middle_misc_v.ko:
+/vendor/lib/modules/bt_drv_connac1x.ko: /vendor/lib/modules/conninfra.ko /vendor/lib/modules/wmt_drv.ko /vendor/lib/modules/btif_drv.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_fpsgo.ko: /vendor/lib/modules/mtk-dvfsrc.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/cpuqos_v3.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/mediatek-drm.ko /vendor/lib/modules/mmqos-common.ko /vendor/lib/modules/mtk-mmdvfs-debug.ko /vendor/lib/modules/mtk-smi.ko /vendor/lib/modules/mtk-mmdvfs.ko /vendor/lib/modules/mtk_dramc.ko /vendor/lib/modules/mtk_panel_ext.ko /vendor/lib/modules/mtk_sync.ko /vendor/lib/modules/leds-mtk.ko /vendor/lib/modules/ite66121_hdmi.ko /vendor/lib/modules/mmprofile.ko /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/mtk-icc-core.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/gpueb.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko /vendor/lib/modules/system_heap.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_disp_notify.ko:
+/vendor/lib/modules/mtk_iommu_mt8xxx.ko:
+/vendor/lib/modules/mtk-cmdq-drv-ext.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/met_gpu_adv_api.ko: /vendor/lib/modules/met.ko
+/vendor/lib/modules/camera_mem.ko:
+/vendor/lib/modules/mtk_cooler_shutdown.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/gps_drv_stp.ko: /vendor/lib/modules/conninfra.ko /vendor/lib/modules/wmt_drv.ko /vendor/lib/modules/btif_drv.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_cooler_sysrst.ko: /vendor/lib/modules/mt8168_thermal.ko /vendor/lib/modules/mt8168_cpufreq.ko /vendor/lib/modules/mt8168_spower.ko /vendor/lib/modules/mtk_thermal_timer.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/nvmem-mt635x-efuse.ko:
+/vendor/lib/modules/mtk-mmdvfs.ko:
+/vendor/lib/modules/snd-soc-mt8168-pcm.ko: /vendor/lib/modules/snd-soc-mtk-common.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_sync.ko:
+/vendor/lib/modules/sensor_list.ko:
+/vendor/lib/modules/mtk_dma_buf_helper.ko:
+/vendor/lib/modules/sloa.ko: /vendor/lib/modules/clkbuf.ko
+/vendor/lib/modules/mtk_dramc.ko:
+/vendor/lib/modules/clkbuf-pmic.ko: /vendor/lib/modules/clkbuf.ko
+/vendor/lib/modules/wmt_chrdev_wifi.ko: /vendor/lib/modules/conninfra.ko /vendor/lib/modules/wmt_drv.ko /vendor/lib/modules/btif_drv.ko /vendor/lib/modules/mtk_disp_notify.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk-emi.ko: /vendor/lib/modules/mtk-dvfsrc.ko
+/vendor/lib/modules/hifixdsp_audio_ipi.ko: /vendor/lib/modules/hifi_dsp.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk-mmdvfs-debug.ko:
+/vendor/lib/modules/mrdump.ko:
+/vendor/lib/modules/cmdq-test.ko: /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/met_emi_api.ko: /vendor/lib/modules/met.ko
+/vendor/lib/modules/connfem.ko:
+/vendor/lib/modules/sc7a20.ko: /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/mc34xx.ko: /vendor/lib/modules/accel_common.ko /vendor/lib/modules/hwmon.ko
+/vendor/lib/modules/mtk_jpeg.ko: /vendor/lib/modules/mtk-icc-core.ko
+/vendor/lib/modules/ged.ko: /vendor/lib/modules/gpueb.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko /vendor/lib/modules/system_heap.ko /vendor/lib/modules/mtk_gpufreq.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk_thermal_timer.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/zram.ko: /vendor/lib/modules/zsmalloc.ko
+/vendor/lib/modules/cmdq_helper_inf.ko: /vendor/lib/modules/mtk-cmdq-drv-ext.ko /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/mtk-vcodec-dec-v1.ko: /vendor/lib/modules/mtk-vcodec-common.ko /vendor/lib/modules/mtk-icc-core.ko
+/vendor/lib/modules/mt63xx-debug.ko:
+/vendor/lib/modules/tz_ndbg.ko: /vendor/lib/modules/tz_module.ko
+/vendor/lib/modules/mtk_mm_heap.ko:
+/vendor/lib/modules/fhctl.ko: /vendor/lib/modules/aee_aed.ko /vendor/lib/modules/mrdump.ko
+/vendor/lib/modules/clk-dbg-mt8168.ko:
