@@ -1,0 +1,12 @@
+#INTERNAL_START
+import /vendor/etc/init/hw/init.mtkgki.rc
+
+on post-fs
+
+
+on boot
+
+
+
+
+#INTERNAL_END
