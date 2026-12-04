@@ -1,0 +1,11 @@
+on charger
+    ## Leo add for support csci 20211202
+    load_persist_props
+    ## Leo add end
+    wait /sys/block/zram0 10
+    start kpoc_charger
+
+service kpoc_charger /system/bin/kpoc_charger
+    group system wakelock
+    capabilities BLOCK_SUSPEND SYS_ADMIN SYS_BOOT
+    disabled
